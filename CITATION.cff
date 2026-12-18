@@ -5,7 +5,7 @@ title: "TrustGuard-FL: Trustworthy Federated Learning for Network Intrusion and 
 authors:
   - given-names: Mortadha
     family-names: Ghnimi
-    affiliation: "M.S. Artificial Intelligence, Grand Valley State University"
+    affiliation: "Grand Valley State University"
     email: ghnimim@mail.gvsu.edu
 license: MIT
 repository-code: https://github.com/mortadhaghnimi/trustguard-fl
