@@ -36,6 +36,14 @@ python -m scripts.run configs/smoke.json --out runs/smoke
 python -m scripts.render runs/smoke runs/smoke-report
 ```
 
+To independently check the archived confusion counts, macro-F1 values, paired effects and summary statistics without installing dependencies, run:
+
+```bash
+python -m scripts.audit_results
+```
+
+This checks internal consistency of the archived tables. It does not retrain models or independently verify AUC, feature importance, or raw data provenance.
+
 Tests and rendering the bundled results work offline. Preparation downloads approximately 47 MB, checks SHA-256 and reports the complete audit. Even smoke mode audits both full files first, then draws stratified 2,000-row samples from each side with seed 719 and trains for two rounds. Allow several GB of RAM. Use a fresh output path per run to protect previous evidence.
 
 ### Reproduce or extend
