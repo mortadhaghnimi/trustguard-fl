@@ -21,6 +21,10 @@ Mean macro-F1 over three seeds. Loss is the difference between each method's cle
 
 Median aggregation had a smaller average loss in these runs. Results varied considerably under non-IID allocation. Clean non-IID FedAvg also flagged 39.33% of normal test flows, so the model is unsuitable for automatic blocking at the fixed 0.5 threshold.
 
+![Confusion matrix for clean non-IID FedAvg, showing mean counts and row rates](reports/figures/confusion.png)
+
+*Clean non-IID FedAvg on the test set. Counts are averaged across three seeds.*
+
 The test features were used to remove exact encoded matches from training. This overlap audit changes the training distribution. The study does not establish performance on independent networks or unseen attack families.
 
 [Research report](reports/TrustGuard-FL-report.pdf) · [Full metrics](reports/tables/summary.csv) · [Paired results](reports/tables/paired.csv) · [Model card](MODEL_CARD.md)
