@@ -1,0 +1,64 @@
+{
+  "overlap": 13401,
+  "duplicates": 62719,
+  "train": 99221,
+  "test": 82332,
+  "dimensions": 74,
+  "train_counts": {
+    "Normal": 51239,
+    "Exploits": 18648,
+    "Fuzzers": 14623,
+    "Reconnaissance": 6159,
+    "Generic": 3682,
+    "DoS": 2865,
+    "Shellcode": 1072,
+    "Analysis": 469,
+    "Backdoor": 344,
+    "Worms": 120
+  },
+  "test_counts": {
+    "Normal": 37000,
+    "Generic": 18871,
+    "Exploits": 11132,
+    "Fuzzers": 6062,
+    "DoS": 4089,
+    "Reconnaissance": 3496,
+    "Analysis": 677,
+    "Backdoor": 583,
+    "Shellcode": 378,
+    "Worms": 44
+  },
+  "sha256": {
+    "testing": "0ebd9eb06d53ae223fbe7948737985e851e00e9c20140508d653de4b1655fdd6",
+    "training": "7ec02e7e44d72bd265716b33fda0c7f2188b658e3a4ae1aa2c4b306134cd818c"
+  },
+  "python": "3.12.16",
+  "torch": "2.6.0+cpu",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "pandas": "2.2.3",
+  "device": "cpu",
+  "config": {
+    "train": 0,
+    "test": 0,
+    "clients": 5,
+    "alpha": 0.4,
+    "seeds": [
+      17,
+      31,
+      53
+    ],
+    "rounds": 10,
+    "epochs": 1,
+    "batch": 512,
+    "lr": 0.003,
+    "mu": 0.1,
+    "trees": 120,
+    "device": "cpu",
+    "permutations": 5,
+    "explain_n": 10000,
+    "threads": 1
+  },
+  "stage": "all",
+  "seed": 31
+}

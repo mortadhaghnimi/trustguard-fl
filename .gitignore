@@ -1,0 +1,11 @@
+data/raw/
+runs/
+*.py[cod]
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+*.joblib
+*.pt
+slurm-*.out
+.DS_Store

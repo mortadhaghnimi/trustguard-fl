@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use TrustGuard-FL in your research, please cite this software."
+type: software
+title: "TrustGuard-FL: Trustworthy Federated Learning for Network Intrusion and Anomaly Detection"
+authors:
+  - given-names: Mortadha
+    family-names: Ghnimi
+    affiliation: "M.S. Artificial Intelligence, Grand Valley State University"
+    email: ghnimim@mail.gvsu.edu
+license: MIT
+repository-code: https://github.com/mortadhaghnimi/trustguard-fl
+url: https://mortadhaghnimi.github.io
