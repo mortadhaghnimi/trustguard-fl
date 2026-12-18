@@ -15,6 +15,10 @@ Mean macro-F1 over three seeds. Loss is the difference between each method's cle
 | Non-IID | FedAvg | 0.803 | 0.741 | 6.20 |
 | Non-IID | Coordinate-wise median | 0.804 | 0.814 | -0.98 |
 
+![Macro-F1 loss under label flipping for FedAvg and coordinate-wise median, with standard deviation across seeds](reports/figures/defense.png)
+
+*Loss relative to each method’s clean score. Error bars show standard deviation across three seeds.*
+
 Median aggregation had a smaller average loss in these runs. Results varied considerably under non-IID allocation. Clean non-IID FedAvg also flagged 39.33% of normal test flows, so the model is unsuitable for automatic blocking at the fixed 0.5 threshold.
 
 The test features were used to remove exact encoded matches from training. This overlap audit changes the training distribution. The study does not establish performance on independent networks or unseen attack families.
